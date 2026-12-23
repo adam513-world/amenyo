@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>아멘, 그런데요? · 영상으로 못다 한 이야기</title>
+<meta name="description" content="2분 영상에 다 담지 못한 역사 기록, 성경 원문, 참고 자료까지 차근차근 풀어 두는 '아멘, 그런데요?'의 깊은 자료실. 궁금했던 성경·교회 이야기를 더 깊이 만나 보세요.">
+<link rel="canonical" href="https://adam513-world.github.io/amenyo/">
+<meta name="theme-color" content="#101929">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="아멘, 그런데요?">
+<meta property="og:title" content="아멘, 그런데요? · 영상으로 못다 한 이야기">
+<meta property="og:description" content="2분 영상에 다 담지 못한 역사 기록, 성경 원문, 참고 자료까지 차근차근 풀어 둡니다.">
+<meta property="og:url" content="https://adam513-world.github.io/amenyo/">
+<meta property="og:image" content="https://adam513-world.github.io/amenyo/assets/banner.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#101929;
+    --navy-2:#162238;
+    --navy-3:#1E2E4A;
+    --cream:#FCF8EE;
+    --cream-2:#F4EDDD;
+    --paper:#FFFDF8;
+    --gold:#F6C85C;
+    --gold-deep:#C8942A;
+    --ink:#1A2334;
+    --muted:#566072;
+    --line:rgba(16,25,41,.12);
+    --line-gold:rgba(246,200,92,.32);
+    --sans:"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    --pad:18px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:var(--sans);font-size:16.5px;line-height:1.8;
+    letter-spacing:-0.01em;word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;-webkit-tap-highlight-color:rgba(246,200,92,.25)}
+  img{max-width:100%;display:block}
+  .wrap{width:min(680px, calc(100% - var(--pad) * 2));margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--navy);padding:12px 16px;border-radius:0 0 10px 0;z-index:99;font-weight:700}
+  .skip:focus{left:0}
+
+  /* ───────── hero ───────── */
+  .hero{
+    position:relative;isolation:isolate;overflow:hidden;
+    color:var(--cream);
+    background:linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);
+    padding:22px 0 26px;
+    text-align:center;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:-24px;z-index:-2;
+    background:url("assets/banner.jpg") center/cover no-repeat;
+    filter:blur(14px) brightness(.62) saturate(.9);
+    opacity:.7;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:
+      radial-gradient(70% 55% at 50% 30%, rgba(246,200,92,.14) 0%, rgba(246,200,92,0) 70%),
+      radial-gradient(rgba(255,244,214,.07) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(16,25,41,.40) 0%, rgba(16,25,41,.82) 60%, var(--navy-2) 100%);
+    background-size:auto, 3px 3px, auto;
+  }
+  .logo{
+    width:76px;height:76px;margin:0 auto;border-radius:50%;object-fit:cover;
+    border:2px solid var(--gold);
+    box-shadow:0 0 0 5px rgba(246,200,92,.10), 0 14px 30px rgba(0,0,0,.42);
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:7px;
+    margin:12px 0 0;padding:6px 14px;border-radius:999px;
+    border:1px solid var(--line-gold);background:rgba(246,200,92,.09);
+    color:var(--gold);font-size:12.5px;font-weight:500;letter-spacing:.03em;line-height:1.5;
+  }
+  .badge::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
+  .hero h1{
+    margin:12px 0 0;font-weight:900;
+    font-size:clamp(31px,9vw,48px);line-height:1.24;letter-spacing:-0.035em;
+    color:#FFFBF2;
+  }
+  .hero h1 .gold{color:var(--gold)}
+  .hero .quote{
+    margin:12px auto 0;max-width:30em;
+    color:rgba(252,248,238,.86);font-size:15px;line-height:1.78;font-weight:400;
+  }
+  .hero .cta-row{margin:16px 0 0}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    width:100%;min-height:52px;padding:13px 22px;border-radius:999px;
+    text-decoration:none;font-weight:700;font-size:16px;letter-spacing:-0.01em;line-height:1.3;
+    background:var(--gold);color:var(--navy);
+    box-shadow:0 12px 26px rgba(0,0,0,.28);
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn:hover{background:#FFD470;transform:translateY(-2px);box-shadow:0 16px 30px rgba(0,0,0,.34)}
+  .btn:active{transform:translateY(0)}
+  .btn:focus-visible,.link:focus-visible,.sister:focus-visible,.backlink:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .btn--ghost{
+    background:transparent;color:var(--cream);margin-top:10px;
+    border:1px solid rgba(252,248,238,.26);box-shadow:none;min-height:48px;font-weight:500;font-size:15px;
+  }
+  .btn--ghost:hover{background:rgba(252,248,238,.09);box-shadow:none}
+  .hero .tagline{
+    margin:12px 0 0;color:rgba(252,248,238,.48);font-size:12px;letter-spacing:.02em;
+  }
+  @media (max-width:479px){
+    .btn--ghost,.hero .tagline{display:none}
+  }
+  @media (min-width:600px){
+    .hero{padding:56px 0 64px}
+    .logo{width:120px;height:120px}
+    .badge{font-size:14px;padding:8px 17px;margin-top:22px}
+    .hero h1{margin-top:18px}
+    .hero .quote{margin-top:18px;font-size:17px;line-height:1.85}
+    .hero .cta-row{margin-top:28px;display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+    .btn{width:auto}
+    .btn--ghost{margin-top:0}
+    .hero .tagline{margin-top:16px;font-size:13px}
+  }
+  @media (min-width:1000px){ .logo{width:136px;height:136px} }
+
+  /* ───────── sections ───────── */
+  section{padding:40px 0}
+  .eyebrow{
+    display:flex;align-items:center;gap:9px;margin:0 0 10px;
+    color:var(--gold-deep);font-size:12px;font-weight:700;letter-spacing:.14em;
+  }
+  .eyebrow::before{content:"";width:20px;height:1px;background:var(--gold-deep);flex:none}
+  h2{
+    margin:0;font-weight:900;font-size:clamp(23px,5.6vw,30px);
+    line-height:1.34;letter-spacing:-0.03em;color:var(--navy);
+  }
+  .sec-desc{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.75}
+  @media (min-width:600px){ .sec-desc{font-size:15.5px;line-height:1.8} }
+
+  /* ───────── stories ───────── */
+  .stories{background:var(--cream);padding-top:26px}
+  @media (min-width:600px){ .stories{padding-top:44px} }
+  .ep-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:16px}
+  .ep{
+    display:flex;flex-direction:column;
+    background:var(--paper);border:1px solid var(--line);border-radius:22px;
+    padding:12px;
+    box-shadow:0 10px 26px rgba(16,25,41,.05);
+  }
+  .thumb{
+    position:relative;width:100%;aspect-ratio:4/5;border-radius:15px;overflow:hidden;
+    background:linear-gradient(160deg,var(--navy-3) 0%,var(--navy) 100%);
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:center 46%}
+  .thumb--soon{
+    aspect-ratio:auto;min-height:112px;padding:16px 16px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;
+    color:var(--gold);
+    background:
+      radial-gradient(80% 90% at 50% 0%, rgba(246,200,92,.20) 0%, rgba(246,200,92,0) 70%),
+      radial-gradient(rgba(255,244,214,.08) 1px, transparent 1px),
+      linear-gradient(165deg,var(--navy-3) 0%,var(--navy) 100%);
+    background-size:auto, 3px 3px, auto;
+    overflow:hidden;
+  }
+  .thumb--soon .status{position:static;backdrop-filter:none}
+  .thumb--soon .soon-line{display:flex;align-items:baseline;gap:10px}
+  .thumb--soon .num{font-weight:900;font-size:26px;line-height:1;letter-spacing:-0.03em;color:var(--gold)}
+  .thumb--soon .lbl{font-size:10.5px;letter-spacing:.2em;color:rgba(252,248,238,.66);font-weight:500}
+  .thumb--soon .qm{position:absolute;right:14px;bottom:-8px;font-weight:900;font-size:72px;line-height:1;color:rgba(246,200,92,.12);pointer-events:none}
+  .status{
+    position:absolute;top:10px;left:10px;z-index:1;
+    padding:5px 11px;border-radius:999px;font-size:11.5px;font-weight:700;letter-spacing:.02em;line-height:1.4;
+    backdrop-filter:blur(4px);
+  }
+  .status--live{background:var(--gold);color:var(--navy);box-shadow:0 4px 12px rgba(0,0,0,.25)}
+  .status--dark{background:rgba(16,25,41,.74);color:var(--gold);border:1px solid var(--line-gold)}
+  .status--dark.plan{color:rgba(252,248,238,.80);border-color:rgba(252,248,238,.24)}
+
+  .ep-body{display:flex;flex-direction:column;flex:1 1 auto;min-width:0;padding:14px 6px 6px}
+  .ep-meta{display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--gold-deep)}
+  .ep-meta .sep{color:rgba(16,25,41,.2);font-weight:400}
+  .ep-meta .state{color:var(--muted);font-weight:500;letter-spacing:-0.01em;font-size:12.5px}
+  .ep h3{
+    margin:6px 0 0;font-weight:900;font-size:21px;line-height:1.4;
+    letter-spacing:-0.025em;color:var(--navy);
+  }
+  .verse{
+    display:inline-flex;align-items:center;gap:6px;align-self:flex-start;
+    margin:10px 0 0;padding:5px 12px 5px 10px;border-radius:9px;
+    background:var(--cream-2);color:#59491F;font-size:13px;font-weight:500;line-height:1.5;
+  }
+  .verse::before{content:"📖";font-size:13px;line-height:1}
+  .ep p{margin:10px 0 0;color:var(--muted);font-size:15px;line-height:1.78}
+  .ep .acts{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+  .btn--read{
+    min-height:50px;border-radius:14px;margin:0;font-size:15.5px;
+    box-shadow:0 8px 20px rgba(200,148,42,.22);
+  }
+  .btn--read:hover{transform:translateY(-2px)}
+  .ep .link{
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    min-height:44px;padding:8px 6px;
+    color:var(--navy);font-weight:700;font-size:14px;text-decoration:none;
+  }
+  .ep .link span{border-bottom:1.5px solid var(--gold);padding-bottom:1px}
+  .ep .link svg{width:14px;height:14px;flex:none;color:var(--gold-deep)}
+  .ep .link:hover{color:var(--gold-deep)}
+  .ep .soon-note{margin-top:12px;padding:11px 14px;border-radius:11px;background:var(--cream);color:#727C8C;font-size:13.5px;font-weight:500;text-align:center}
+
+  @media (min-width:600px){
+    .ep{
+      display:grid;grid-template-columns:168px minmax(0,1fr);gap:22px;align-items:stretch;
+      padding:16px;border-radius:24px;
+    }
+    .thumb{aspect-ratio:9/16;border-radius:16px}
+    .thumb--soon{aspect-ratio:9/16;min-height:0;gap:8px;padding:16px 10px}
+    .thumb--soon .num{font-size:34px}
+    .thumb--soon .soon-line{flex-direction:column;align-items:center;gap:5px}
+    .thumb--soon .qm{right:8px;bottom:-6px;font-size:64px}
+    .ep-body{padding:4px 6px 4px 0}
+    .ep h3{font-size:22px}
+    .ep .acts{flex-direction:row;align-items:center;gap:12px;flex-wrap:wrap}
+    .btn--read{width:auto;padding:12px 20px;min-height:48px;font-size:14.5px}
+    .ep .link{justify-content:flex-start;padding:8px 4px}
+    .soon-note{width:100%}
+  }
+
+  /* ───────── features ───────── */
+  .about{background:var(--navy);color:var(--cream);position:relative;overflow:hidden;padding:44px 0}
+  .about::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(60% 50% at 88% 0%, rgba(246,200,92,.13) 0%, rgba(246,200,92,0) 70%),
+      radial-gradient(rgba(255,244,214,.05) 1px, transparent 1px);
+    background-size:auto, 3px 3px;
+  }
+  .about .wrap{position:relative}
+  .about .eyebrow{color:var(--gold)}
+  .about .eyebrow::before{background:var(--gold)}
+  .about h2{color:#FFFBF2}
+  .about .sec-desc{color:rgba(252,248,238,.68)}
+  .feats{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+  .feat{
+    display:grid;grid-template-columns:auto minmax(0,1fr);gap:13px;align-items:center;
+    padding:14px 16px;border-radius:15px;min-height:62px;
+    border:1px solid rgba(252,248,238,.12);
+    background:rgba(252,248,238,.045);
+  }
+  .feat .n{
+    display:flex;align-items:center;justify-content:center;
+    width:36px;height:36px;border-radius:50%;
+    background:rgba(246,200,92,.12);border:1px solid var(--line-gold);
+    color:var(--gold);font-weight:900;font-size:13px;letter-spacing:-0.02em;
+  }
+  .feat p{margin:0;font-size:15.5px;line-height:1.6;color:rgba(252,248,238,.92);font-weight:500}
+  .about .cta-row{margin:24px 0 0}
+
+  /* ───────── sisters / footer ───────── */
+  .sisters{background:var(--cream-2);padding:40px 0 0}
+  .sisters h2{font-size:21px}
+  .sister-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+  .sister{
+    display:flex;align-items:center;gap:13px;text-decoration:none;min-height:68px;
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:13px 16px;transition:transform .16s ease, box-shadow .16s ease;
+  }
+  .sister:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(16,25,41,.08)}
+  .sister .ic{
+    width:40px;height:40px;border-radius:12px;flex:none;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--navy);color:var(--gold);font-weight:900;font-size:15px;
+  }
+  .sister .tx{flex:1 1 auto;min-width:0}
+  .sister .nm{display:block;font-weight:700;font-size:15.5px;color:var(--navy);line-height:1.4}
+  .sister .ds{display:block;font-size:13px;color:var(--muted);line-height:1.5}
+  .sister .ar{flex:none;color:var(--gold-deep);width:18px;height:18px}
+  footer{
+    margin-top:34px;background:var(--navy);color:rgba(252,248,238,.62);
+    padding:22px 0 calc(22px + env(safe-area-inset-bottom));text-align:center;font-size:12.5px;line-height:1.7;
+  }
+  footer .brand{color:var(--cream);font-weight:700;letter-spacing:-0.01em}
+  footer .note{display:block;margin-top:4px;color:rgba(252,248,238,.42);font-size:11.5px}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#stories">이야기 목록으로 바로가기</a>
+
+<!-- ───────────── HERO ───────────── -->
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="assets/profile.png" width="136" height="136" alt="아멘, 그런데요? 채널 로고 — 말풍선 안의 십자가와 물음표">
+    <div><span class="badge">영상으로 못다 한 이야기 · 깊은 자료실</span></div>
+    <h1>아멘, <span class="gold">그런데요?</span></h1>
+    <p class="quote">"2분 영상에 다 담지 못한 역사 기록, 성경 원문, 참고 자료까지 차근차근 풀어 둡니다."</p>
+    <div class="cta-row">
+      <a class="btn" href="https://www.youtube.com/@아멘그런데요" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12s0-3.8-.5-5.6a3 3 0 0 0-2.1-2.1C18.6 3.8 12 3.8 12 3.8s-6.6 0-8.4.5A3 3 0 0 0 1.5 6.4C1 8.2 1 12 1 12s0 3.8.5 5.6a3 3 0 0 0 2.1 2.1c1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.8 23 12 23 12ZM9.8 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+        유튜브 채널 바로가기
+      </a>
+      <a class="btn btn--ghost" href="#stories">이야기 목록 보기</a>
+    </div>
+    <p class="tagline">알고 보면 더 재미있는, 교회 안팎의 진짜 뜻</p>
+  </div>
+</header>
+
+<main>
+<!-- ───────────── STORIES ───────────── -->
+<section class="stories" id="stories">
+  <div class="wrap">
+    <p class="eyebrow">영상으로 못다 한 이야기</p>
+    <h2>성탄 시즌 시리즈</h2>
+    <p class="sec-desc">2분 영상에 담지 못한 이야기를, 여기서는 역사 기록과 성경 원문까지 차근차근 풀어 둡니다.</p>
+
+    <ol class="ep-list">
+      <!-- EP.01 -->
+      <li class="ep">
+        <div class="thumb">
+          <span class="status status--live">공개</span>
+          <img src="assets/ep01_thumb.jpg" width="720" height="1280" alt="EP.01 썸네일 — 별이 빛나는 밤, 들판에 모인 목자들과 양 떼">
+        </div>
+        <div class="ep-body">
+          <div class="ep-meta">EP.01<span class="sep">|</span><span class="state">영상 공개 · 깊은 자료 공개</span></div>
+          <h3>성탄절은 왜 12월 25일일까요?</h3>
+          <span class="verse">누가복음 2:8-11</span>
+          <p>복음서는 그날이 언제인지 알려 주지 않습니다. 초기 300년의 침묵, 12월 25일이 자리 잡기까지의 두 가지 기원설과 최초의 문헌 기록까지.</p>
+          <div class="acts">
+            <a class="btn btn--read" href="ep01.html">📖 영상으로 못다 한 이야기 읽기 →</a>
+            <a class="link" href="https://www.youtube.com/@아멘그런데요" target="_blank" rel="noopener">
+              <span>유튜브 채널에서 영상 보기</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </li>
+
+      <!-- EP.02 -->
+      <li class="ep">
+        <div class="thumb thumb--soon" aria-hidden="true">
+          <span class="status status--dark">깊은 자료 준비 중</span>
+          <span class="soon-line"><span class="num">EP.02</span><span class="lbl">COMING SOON</span></span>
+          <span class="qm">?</span>
+        </div>
+        <div class="ep-body">
+          <div class="ep-meta">EP.02<span class="sep">|</span><span class="state">깊은 자료 준비 중</span></div>
+          <h3>동방박사는 정말 3명이었을까요?</h3>
+          <span class="verse">마태복음 2:1-11</span>
+          <p>예물 3가지 때문에 굳어진 숫자? 성경엔 없는 이야기.</p>
+          <span class="soon-note">영상과 깊은 자료를 준비하고 있어요</span>
+        </div>
+      </li>
+
+      <!-- EP.03 -->
+      <li class="ep">
+        <div class="thumb thumb--soon" aria-hidden="true">
+          <span class="status status--dark plan">깊은 자료 준비 중</span>
+          <span class="soon-line"><span class="num">EP.03</span><span class="lbl">UP NEXT</span></span>
+          <span class="qm">?</span>
+        </div>
+        <div class="ep-body">
+          <div class="ep-meta">EP.03<span class="sep">|</span><span class="state">깊은 자료 준비 중</span></div>
+          <h3>산타클로스는 진짜 실존 인물이었을까요?</h3>
+          <p>4세기 튀르키예 주교 성 니콜라우스의 반전 실화.</p>
+          <span class="soon-note">다음 이야기로 준비 중이에요</span>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────── FEATURES ───────────── -->
+<section class="about" id="about">
+  <div class="wrap">
+    <p class="eyebrow">채널 특징</p>
+    <h2>아멘, 그런데요?는<br>이렇게 만듭니다</h2>
+    <ul class="feats">
+      <li class="feat"><span class="n">01</span><p>궁금한 교회 상식을 2분 만에</p></li>
+      <li class="feat"><span class="n">02</span><p>고전 유화풍 일러스트와 따뜻한 내레이션</p></li>
+      <li class="feat"><span class="n">03</span><p>댓글로 함께 나누는 오늘의 한 줄 기도</p></li>
+    </ul>
+    <div class="cta-row">
+      <a class="btn" href="https://www.youtube.com/@아멘그런데요" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12s0-3.8-.5-5.6a3 3 0 0 0-2.1-2.1C18.6 3.8 12 3.8 12 3.8s-6.6 0-8.4.5A3 3 0 0 0 1.5 6.4C1 8.2 1 12 1 12s0 3.8.5 5.6a3 3 0 0 0 2.1 2.1c1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.8 23 12 23 12ZM9.8 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+        유튜브에서 만나요
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ───────────── SISTERS + FOOTER ───────────── -->
+<section class="sisters" aria-labelledby="sisters-title">
+  <div class="wrap">
+    <p class="eyebrow">자매 채널</p>
+    <h2 id="sisters-title">함께 보면 좋은 채널</h2>
+    <ul class="sister-list">
+      <li>
+        <a class="sister" href="https://adam513-world.github.io/adam513-world-bible/" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">틈</span>
+          <span class="tx"><span class="nm">틈나면 아멘</span><span class="ds">하루 1분 말씀 · 무료 바탕화면 &amp; 나눔 카드</span></span>
+          <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a class="sister" href="https://adam513-world.github.io/huniejay/" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">후</span>
+          <span class="tx"><span class="nm">후니제이</span><span class="ds">따뜻한 피아노와 짧은 마음 처방전, 후니즈 카페</span></span>
+          <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <footer>
+    <div class="wrap">
+      <span class="brand">© 아멘, 그런데요? (@아멘그런데요)</span>
+      <span class="note">영상으로 못다 한 이야기 · 깊은 성경·교회사 자료실</span>
+    </div>
+  </footer>
+</section>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# 아멘, 그런데요? — 영상으로 못다 한 이야기
+
+「아멘, 그런데요?」(@아멘그런데요) 채널의 깊은 자료실 홈페이지입니다.
+2분 영상에 다 담지 못한 역사 기록, 성경 원문, 참고 자료를 차근차근 풀어 둡니다.
+
+- 라이브: https://adam513-world.github.io/amenyo/
+- EP.01 깊은 자료: https://adam513-world.github.io/amenyo/ep01.html
+- 유튜브 채널: https://www.youtube.com/@아멘그런데요
+
+## 구성
+
+- `index.html` — 히어로 + 성탄 시즌 시리즈(EP.01 공개 / EP.02·03 준비 중) + 채널 특징 + 자매 채널
+- `ep01.html` — 「성탄절은 왜 12월 25일일까요? — 영상으로 못다 한 이야기」
+- `assets/profile.png` — 프로필 로고 (512×512)
+- `assets/banner.jpg` — 채널 배너 리사이즈 (1600×900, og:image 겸 히어로 배경)
+- `assets/ep01_thumb.jpg` — EP.01 썸네일 리사이즈 (720×1280)
+- `assets/favicon.png`, `assets/apple-touch-icon.png` — 파비콘
+
+광고·추적 스크립트 없음. 정적 HTML/CSS 단일 파일 2장, GitHub Pages(main / root)로 배포합니다.
