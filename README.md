@@ -7,19 +7,22 @@
 - EP.01 깊은 자료: https://adam513-world.github.io/amenyo/ep01.html
 - EP.02 깊은 자료: https://adam513-world.github.io/amenyo/ep02.html
 - EP.03 깊은 자료: https://adam513-world.github.io/amenyo/ep03.html
+- EP.04 깊은 자료: https://adam513-world.github.io/amenyo/ep04.html (쇼츠 공개 예약: 2026-12-24(목) 08:00 KST)
 - 유튜브 채널: https://www.youtube.com/@아멘그런데요
 
 ## 구성
 
-- `index.html` — 히어로 + 성탄 시즌 시리즈(EP.01·02·03 공개) + 채널 특징 + 자매 채널
+- `index.html` — 히어로 + 성탄 시즌 시리즈(EP.01·02·03 공개, EP.04 예약) + 채널 특징 + 자매 채널
 - `ep01.html` — 「성탄절은 왜 12월 25일일까요? — 영상으로 못다 한 이야기」
 - `ep02.html` — 「동방박사는 정말 3명이었을까요? — 영상으로 못다 한 이야기」
 - `ep03.html` — 「여자 장로, 남자 권사… 성경에 있을까요? — 영상으로 못다 한 이야기 · 교단별 직분 비교와 한국 교회사」
+- `ep04.html` — 「누가 산타를 망쳐 놓았나? — 성 니콜라우스의 진짜 이야기 · 상업화와 성탄의 본질」
 - `assets/profile.png` — 프로필 로고 (512×512)
 - `assets/banner.jpg` — 채널 배너 리사이즈 (1600×900, og:image 겸 히어로 배경)
 - `assets/ep01_thumb.jpg` — EP.01 썸네일 리사이즈 (720×1280)
 - `assets/ep02_thumb.jpg` — EP.02 썸네일 리사이즈 (720×1280)
 - `assets/ep03_thumb.jpg` — EP.03 썸네일 리사이즈 (720×1280)
+- `assets/ep04_thumb.jpg` — EP.04 썸네일 리사이즈 (720×1280)
 - `assets/favicon.png`, `assets/apple-touch-icon.png` — 파비콘
 
-광고·추적 스크립트 없음. 정적 HTML/CSS 단일 파일 4장, GitHub Pages(main / root)로 배포합니다.
+광고·추적 스크립트 없음. 정적 HTML/CSS 단일 파일 5장, GitHub Pages(main / root)로 배포합니다.
