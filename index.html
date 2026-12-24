@@ -148,6 +148,42 @@
   .sec-desc{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.75}
   @media (min-width:600px){ .sec-desc{font-size:15.5px;line-height:1.8} }
 
+  /* ───────── episode index ───────── */
+  .ep-index{background:var(--cream);padding:20px 0 0}
+  @media (min-width:600px){ .ep-index{padding-top:32px} }
+  .ep-index-box{
+    background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    box-shadow:0 10px 26px rgba(16,25,41,.05);overflow:hidden;
+  }
+  .ep-index-box > summary{
+    list-style:none;display:flex;align-items:center;gap:11px;
+    padding:13px 14px 13px 16px;min-height:58px;cursor:pointer;
+    -webkit-tap-highlight-color:transparent;user-select:none;
+  }
+  .ep-index-box > summary::-webkit-details-marker{display:none}
+  .ep-index-box > summary:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+  .ix-label{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}
+  .ix-kicker{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--gold-deep);line-height:1.4}
+  .ix-title{font-size:17px;font-weight:900;letter-spacing:-0.02em;color:var(--navy);line-height:1.4}
+  .ix-count{flex:none;font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap;padding:4px 9px;border-radius:999px;background:var(--cream-2)}
+  .ix-chev{flex:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--cream-2);color:var(--gold-deep);transition:transform .18s ease}
+  .ix-chev svg{width:15px;height:15px}
+  .ep-index-box[open] .ix-chev{transform:rotate(180deg)}
+  .ep-index-list{list-style:none;margin:0;padding:6px 8px 8px;display:grid;gap:2px;border-top:1px solid var(--line)}
+  .ep-index-list a{
+    display:flex;align-items:center;gap:10px;min-height:48px;padding:9px 8px;
+    border-radius:12px;text-decoration:none;transition:background .16s ease;
+  }
+  .ep-index-list a:hover{background:var(--cream-2)}
+  .ep-index-list a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .ep-index-list .n{flex:none;font-size:12px;font-weight:900;letter-spacing:.03em;color:var(--gold-deep);min-width:44px;line-height:1.5}
+  .ep-index-list .t{flex:1 1 auto;min-width:0;font-size:15.5px;font-weight:700;letter-spacing:-0.02em;line-height:1.45;color:var(--navy)}
+  .ep-index-list .ar{flex:none;width:15px;height:15px;color:var(--gold-deep)}
+  @media (min-width:600px){
+    .ix-title{font-size:18.5px}
+    .ep-index-list .t{font-size:16px}
+  }
+
   /* ───────── stories ───────── */
   .stories{background:var(--cream);padding-top:26px}
   @media (min-width:600px){ .stories{padding-top:44px} }
@@ -322,6 +358,29 @@
 </header>
 
 <main>
+<!-- ───────────── EPISODE INDEX ───────────── -->
+<section class="ep-index" id="ep-index" aria-labelledby="ep-index-title">
+  <div class="wrap">
+    <details class="ep-index-box" open>
+      <summary>
+        <span class="ix-label">
+          <span class="ix-kicker">한눈에 보고 바로 이동</span>
+          <span class="ix-title" id="ep-index-title">회차별 제목 인덱스</span>
+        </span>
+        <span class="ix-count">EP.01~05 · 5편</span>
+        <span class="ix-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 15.5 5.5 9l1.4-1.4L12 12.7l5.1-5.1L18.5 9 12 15.5Z"/></svg></span>
+      </summary>
+      <ol class="ep-index-list">
+        <li><a href="ep01.html"><span class="n">EP.01</span><span class="t">성탄절은 왜 12월 25일일까요?</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg></a></li>
+        <li><a href="ep02.html"><span class="n">EP.02</span><span class="t">동방박사는 정말 3명이었을까요?</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg></a></li>
+        <li><a href="ep03.html"><span class="n">EP.03</span><span class="t">여자 장로, 남자 권사… 성경에 있을까요?</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg></a></li>
+        <li><a href="ep04.html"><span class="n">EP.04</span><span class="t">누가 산타를 망쳐 놓았나?</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg></a></li>
+        <li><a href="ep05.html"><span class="n">EP.05</span><span class="t">베들레헴 여관 주인, 성경에 진짜 나올까?</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5.5 15.5 12 9 18.5l-1.4-1.4L12.7 12 7.6 6.9 9 5.5Z"/></svg></a></li>
+      </ol>
+    </details>
+  </div>
+</section>
+
 <!-- ───────────── STORIES ───────────── -->
 <section class="stories" id="stories">
   <div class="wrap">
